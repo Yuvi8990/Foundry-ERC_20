@@ -3,7 +3,6 @@
 pragma solidity 0.8.20;
 
 contract ManualToken {
-
     mapping(address => uint256) private s_balances;
 
     function name() public pure returns (string memory) {
@@ -18,7 +17,7 @@ contract ManualToken {
         return 18;
     }
 
-    function balanceOf (address _owner) public view returns (uint256) {
+    function balanceOf(address _owner) public view returns (uint256) {
         return s_balances[_owner];
     }
 
